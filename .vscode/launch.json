@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "run kotlin",
+        "type": "shell",
+        "command": "kotlinc main.kt -include-runtime -d main.jar && java -jar main.jar",
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        }
+      }
+    ]
+  }
+  
